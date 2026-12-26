@@ -43,18 +43,25 @@ let curated;
 export async function nottingham() { return curated ??= await (await fetch('content/targets.json')).json(); }
 
 export async function targetsNear(here) {
-  const local = await nottingham();
-  if (local.some(t => dist(t, here) < 6000)) return { targets: local, source: 'nottingham' };
+  const local = await nottingham(), close = m => local.filter(t => dist(t, here) < m).length;
+  if (!close(6000)) return { targets: await osmNear(here), source: 'osm' };
+  if (close(3000) >= 15) return { targets: local, source: 'nottingham' };
+  // Edge of town: keep the hand-written missions and top them up with real places nearby.
+  let extra = []; try { extra = await osmNear(here); } catch (e) { console.warn('[LegIt][places] no top-up:', e.message); }
+  return { targets: [...local, ...extra.filter(x => !local.some(t => dist(t, x) < 80))], source: 'nottingham' };
+}
+
+async function osmNear(here) {
   // Rounded to about 1 km, so the exact starting point isn't sent to the place lookup.
   const lat = here.lat.toFixed(2), lon = here.lon.toFixed(2), key = `legit.places.${lat},${lon}`;
-  try { const hit = JSON.parse(sessionStorage.getItem(key)); if (hit?.length) return { targets: hit, source: 'osm' }; } catch {}
+  try { const hit = JSON.parse(sessionStorage.getItem(key)); if (hit?.length) return hit; } catch {}
   const at = `(around:7000,${lat},${lon})`;
   const q = `[out:json][timeout:25];(nwr${at}[leisure=park][name];nwr${at}[tourism~"^(museum|artwork)$"][name];nwr${at}[amenity~"^(library|theatre|cinema)$"][name];node${at}[railway=station][name];nwr${at}[shop=supermarket][name];);out center tags 250;nwr${at}[amenity~"^(pub|fast_food)$"][name];out center tags 250;`;
   const res = await fetch('https://overpass-api.de/api/interpreter', { method: 'POST', body: new URLSearchParams({ data: q }), signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`places ${res.status}`);
   const targets = fromOSM((await res.json()).elements);
   try { sessionStorage.setItem(key, JSON.stringify(targets)); } catch {}
-  return { targets, source: 'osm' };
+  return targets;
 }
 
 export function fromOSM(elements) {
