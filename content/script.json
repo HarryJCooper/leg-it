@@ -1,0 +1,1284 @@
+{
+ "open": [
+  {
+   "id": "open-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Agent. This is Control, at the Midlands Agency for Reckless Deliveries and Yomping. MARDY, for short."
+    },
+    {
+     "who": "baron",
+     "text": "Hello, runner. It is I, Baron Von Bap. Soon, every cob in Nottingham will be called, a bap."
+    },
+    {
+     "who": "control",
+     "text": "Ignore him. He is from Surrey."
+    }
+   ]
+  },
+  {
+   "id": "open-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Good news, agent. You have been chosen for this mission because of your speed, your courage, and because Darren has a wedding."
+    },
+    {
+     "who": "gary",
+     "text": "Hiya. Gary here. I'm the intern. I've got the map. It's upside down but I've got it."
+    }
+   ]
+  },
+  {
+   "id": "open-3",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Agent, do you read me? Excellent. We have an emergency. Baron Von Bap is on the move."
+    },
+    {
+     "who": "nan",
+     "text": "Is that thing on? Have you had something to eat, love?"
+    },
+    {
+     "who": "control",
+     "text": "Agent, why is your nan on this frequency?"
+    },
+    {
+     "who": "nan",
+     "text": "I've brought sandwiches."
+    }
+   ]
+  },
+  {
+   "id": "open-4",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Agent. MARDY needs you. The car is broken, the bike was stolen, and the helicopter was, on reflection, a leaflet about helicopters. You will have to run."
+    },
+    {
+     "who": "gary",
+     "text": "I liked that leaflet."
+    }
+   ]
+  },
+  {
+   "id": "open-5",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "So, MARDY sends another runner. My geese are hungry."
+    },
+    {
+     "who": "control",
+     "text": "Agent, do not worry about the geese."
+    },
+    {
+     "who": "gary",
+     "text": "You said I should worry about the geese."
+    },
+    {
+     "who": "control",
+     "text": "You should, Gary."
+    }
+   ]
+  }
+ ],
+ "safety": [
+  {
+   "id": "safety-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "House rules. Traffic is real, and the Baron is not. Stop at every road. Your clock stops when you do."
+    }
+   ]
+  },
+  {
+   "id": "safety-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "One serious thing. Look before you cross. If you have to stop, the clock waits for you. The world can wait for one green man."
+    }
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "id": "warmup-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Start gently. We are blending in. You are just a normal person, out for a normal jog, with a normal voice in your head."
+    }
+   ]
+  },
+  {
+   "id": "warmup-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Easy pace to begin. Nobody suspects a slow runner. You will be practically invisible."
+    }
+   ]
+  },
+  {
+   "id": "warmup-3",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "Warm up properly, love. Your grandad never warmed up, and look at him. He's in Skegness."
+    }
+   ]
+  }
+ ],
+ "steady": [
+  {
+   "id": "steady-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Settle in to a nice comfortable pace. You should be able to hold a conversation. Not with me. I am busy."
+    }
+   ]
+  },
+  {
+   "id": "steady-2",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "Just cruise for a bit. You're doing that thing with your legs. Running. That's the one."
+    }
+   ]
+  }
+ ],
+ "tempo": [
+  {
+   "id": "tempo-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Pick it up. Comfortably hard. The pace where you could say one sentence, and that sentence would be, why."
+    }
+   ]
+  },
+  {
+   "id": "tempo-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Tempo now. Strong and steady. Run like you have left the oven on, but you are not yet certain."
+    }
+   ]
+  },
+  {
+   "id": "tempo-3",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "You will never keep this pace up."
+    },
+    {
+     "who": "control",
+     "text": "You will, actually. We did the maths. Hold it right there."
+    }
+   ]
+  }
+ ],
+ "chase_geese": [
+  {
+   "id": "chase_geese-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Contact! Geese! Twelve of them! They are wearing little hats! Run!"
+    }
+   ]
+  },
+  {
+   "id": "chase_geese-2",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "Er, Control? The geese are out."
+    },
+    {
+     "who": "control",
+     "text": "How many geese, Gary?"
+    },
+    {
+     "who": "gary",
+     "text": "All of them."
+    },
+    {
+     "who": "control",
+     "text": "Agent, run!"
+    }
+   ]
+  }
+ ],
+ "chase_inspector": [
+  {
+   "id": "chase_inspector-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Tram inspector, right behind you! I know you are not on a tram! He does not care! Go!"
+    }
+   ]
+  }
+ ],
+ "chase_scooter": [
+  {
+   "id": "chase_scooter-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Mobility scooter, six o'clock. It is Maureen. She has had it chipped. Go, go, go!"
+    }
+   ]
+  }
+ ],
+ "chase_hen": [
+  {
+   "id": "chase_hen-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Hen party approaching! They want you in the photo! They have a spare sash! Run!"
+    }
+   ]
+  }
+ ],
+ "chase_charity": [
+  {
+   "id": "chase_charity-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Clipboard! Clipboard! He has seen you, and he only wants two minutes of your time! Move!"
+    }
+   ]
+  }
+ ],
+ "chase_ex": [
+  {
+   "id": "chase_ex-1",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "Don't look round, but it's your old P E teacher. He's got the bleep test."
+    },
+    {
+     "who": "control",
+     "text": "Dear god. Run!"
+    }
+   ]
+  }
+ ],
+ "chase_baron": [
+  {
+   "id": "chase_baron-1",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "Release, the baguette launcher!"
+    },
+    {
+     "who": "control",
+     "text": "They are very stale! Run!"
+    }
+   ]
+  }
+ ],
+ "chase_swan": [
+  {
+   "id": "chase_swan-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Swan! It can break a man's arm! Nobody has ever checked, but do you want to be the one? Go!"
+    }
+   ]
+  }
+ ],
+ "chase_wasp": [
+  {
+   "id": "chase_wasp-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "One wasp. Just one. But it is really interested in you. Sprint!"
+    }
+   ]
+  }
+ ],
+ "chase_dog": [
+  {
+   "id": "chase_dog-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Small dog, no lead! The owner says he's only being friendly! They always say that! Run!"
+    }
+   ]
+  }
+ ],
+ "chase_nan": [
+  {
+   "id": "chase_nan-1",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "Cooee! You forgot your coat!"
+    },
+    {
+     "who": "control",
+     "text": "Your nan is gaining on you, agent! Do not let her get you with the coat! Go!"
+    }
+   ]
+  }
+ ],
+ "chase_estate": [
+  {
+   "id": "chase_estate-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Estate agent! He thinks you are looking for something with potential! Run!"
+    }
+   ]
+  }
+ ],
+ "escaped": [
+  {
+   "id": "escaped-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "You lost them. Beautiful running. I would clap, but I am holding a biscuit."
+    }
+   ]
+  },
+  {
+   "id": "escaped-2",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "They've given up! One of them's being sick in a hedge!"
+    }
+   ]
+  },
+  {
+   "id": "escaped-3",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Clean escape. Somewhere, a goose is filling in a complaint form."
+    }
+   ]
+  },
+  {
+   "id": "escaped-4",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "Curses! Those legs! Where did you get those legs?"
+    },
+    {
+     "who": "control",
+     "text": "Do not answer that."
+    }
+   ]
+  },
+  {
+   "id": "escaped-5",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "Ooh, you shifted then. That's from my side of the family."
+    }
+   ]
+  }
+ ],
+ "caught": [
+  {
+   "id": "caught-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "They got you. It was brief, and undignified, and I have it all on tape."
+    }
+   ]
+  },
+  {
+   "id": "caught-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Caught. We will put, tactical surrender, in the report. You have lost some dignity."
+    }
+   ]
+  },
+  {
+   "id": "caught-3",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "Oh no. They got you. I looked away, if that helps. I didn't, but I could say I did."
+    }
+   ]
+  },
+  {
+   "id": "caught-4",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "Too slow! I have seen faster dough!"
+    },
+    {
+     "who": "control",
+     "text": "That one hurt because it was good."
+    }
+   ]
+  }
+ ],
+ "recover": [
+  {
+   "id": "recover-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Ease off. Slow jog, or walk if you like. Breathe in through the nose, out through the regret."
+    }
+   ]
+  },
+  {
+   "id": "recover-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Recover. Jog it out. Try to look like you meant to do that."
+    }
+   ]
+  },
+  {
+   "id": "recover-3",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "Slow down now, love. Have a breather. Shake your arms out. Not like that."
+    }
+   ]
+  },
+  {
+   "id": "recover-4",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "You can slow down now. I've slowed down as well. I was sitting down, but I've slowed down."
+    }
+   ]
+  }
+ ],
+ "sprint": [
+  {
+   "id": "sprint-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Sprint! Now! Do not ask questions! There is no time for questions!"
+    }
+   ]
+  },
+  {
+   "id": "sprint-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Go! Fast as you like! Faster than you like!"
+    }
+   ]
+  },
+  {
+   "id": "sprint-3",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "Sprint! Sorry, Control lets me do one. Sprint!"
+    }
+   ]
+  },
+  {
+   "id": "sprint-4",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "Seize them!"
+    },
+    {
+     "who": "control",
+     "text": "Sprint, agent, sprint!"
+    }
+   ]
+  }
+ ],
+ "sprint_done": [
+  {
+   "id": "sprint_done-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Stop sprinting. Lovely. You looked like a startled deckchair, but a quick one."
+    }
+   ]
+  },
+  {
+   "id": "sprint_done-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "And ease off. Walk or jog. That one frightened a pigeon."
+    }
+   ]
+  },
+  {
+   "id": "sprint_done-3",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "That's enough of that. You'll do yourself a mischief."
+    }
+   ]
+  }
+ ],
+ "slow": [
+  {
+   "id": "slow-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Agent, a gentle note. You are being overtaken by a man carrying a sofa."
+    }
+   ]
+  },
+  {
+   "id": "slow-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "A bit quicker, if you can. The dot on my screen is moving, but so do continents."
+    }
+   ]
+  },
+  {
+   "id": "slow-3",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "Control says speed up. I think you're doing great. But also, speed up."
+    }
+   ]
+  },
+  {
+   "id": "slow-4",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "Is that running? Or are you being delivered?"
+    },
+    {
+     "who": "control",
+     "text": "Prove him wrong. Pick it up a touch."
+    }
+   ]
+  },
+  {
+   "id": "slow-5",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "Come on, duck, chop chop. I've had hips that moved faster than that."
+    }
+   ]
+  }
+ ],
+ "fast": [
+  {
+   "id": "fast-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "You are well ahead of the pace. Save some for later. This is a mission, not a tantrum."
+    }
+   ]
+  },
+  {
+   "id": "fast-2",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "You're going faster than the plan! We didn't plan for that! There's a whole other plan for that!"
+    }
+   ]
+  }
+ ],
+ "halfway": [
+  {
+   "id": "halfway-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Halfway. The hard part is behind you. That is a lie. The hard part is a hill. But well done."
+    }
+   ]
+  },
+  {
+   "id": "halfway-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "You are half way to {target}. It is now exactly as far to give up as it is to carry on."
+    }
+   ]
+  },
+  {
+   "id": "halfway-3",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "Halfway! I've put a sticker on the map. It's a dinosaur. I've put it in the river by accident."
+    }
+   ]
+  }
+ ],
+ "ahead": [
+  {
+   "id": "ahead-1",
+   "parts": [
+    {
+     "who": "brenda",
+     "text": "You are {time} ahead of schedule."
+    }
+   ]
+  }
+ ],
+ "behind": [
+  {
+   "id": "behind-1",
+   "parts": [
+    {
+     "who": "brenda",
+     "text": "You are {time} behind schedule."
+    }
+   ]
+  }
+ ],
+ "ontime": [
+  {
+   "id": "ontime-1",
+   "parts": [
+    {
+     "who": "brenda",
+     "text": "You are exactly on schedule. I am as surprised as you are."
+    }
+   ]
+  }
+ ],
+ "status": [
+  {
+   "id": "status-1",
+   "parts": [
+    {
+     "who": "brenda",
+     "text": "{dist} to go. {time} on the clock."
+    }
+   ]
+  }
+ ],
+ "minute": [
+  {
+   "id": "minute-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "One minute left, agent. Sixty seconds. Fifty nine now. It is how minutes work."
+    }
+   ]
+  },
+  {
+   "id": "minute-2",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "One minute, runner! Tick, tock!"
+    },
+    {
+     "who": "control",
+     "text": "He is doing the tick tock himself. There is no clock. Keep going."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "id": "final-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "This is it. {target} is just ahead. Everything you have got. Go, go, go!"
+    }
+   ]
+  },
+  {
+   "id": "final-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Final push! Imagine the finish line. Now imagine it is closing in ten minutes and you need a wee. Go!"
+    }
+   ]
+  },
+  {
+   "id": "final-3",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "No! They are nearly at {target}! Stop them!"
+    },
+    {
+     "who": "gary",
+     "text": "Run! I can't look! I am looking! Run!"
+    }
+   ]
+  }
+ ],
+ "near": [
+  {
+   "id": "near-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "You should see it any second. Look casual. Casual, I said."
+    }
+   ]
+  },
+  {
+   "id": "near-2",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "You're so close! I can almost see you! I can't, I'm in Derby. But almost!"
+    }
+   ]
+  }
+ ],
+ "arrive": [
+  {
+   "id": "arrive-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "You are there! Stop the clock!"
+    }
+   ]
+  },
+  {
+   "id": "arrive-2",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "They made it! They actually made it! I owe Control a fiver!"
+    }
+   ]
+  }
+ ],
+ "arrive_close": [
+  {
+   "id": "arrive_close-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "You made it, with {time} to spare. My tea went cold. I did not even notice. I have noticed now."
+    }
+   ]
+  }
+ ],
+ "arrive_late": [
+  {
+   "id": "arrive_late-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "You are there. The clock ran out {time} ago, but you got there, and the Baron had stopped for a wee. Mission accomplished, on a technicality."
+    }
+   ]
+  },
+  {
+   "id": "arrive_late-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "You arrived {time} late. In spy terms that is a disaster. In plumber terms, that is early."
+    }
+   ]
+  }
+ ],
+ "timeout": [
+  {
+   "id": "timeout-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "That is time. The deadline has gone. But the Baron is stuck in the one way system. Keep running, you can still do this."
+    }
+   ]
+  },
+  {
+   "id": "timeout-2",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "Time is up! I win!"
+    },
+    {
+     "who": "control",
+     "text": "He has gone to the wrong place, agent. Keep going. We can still get there first."
+    }
+   ]
+  }
+ ],
+ "cooldown": [
+  {
+   "id": "cooldown-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Now, act natural. Walk it off. Slow, easy steps. You have never stolen anything in your life."
+    }
+   ]
+  },
+  {
+   "id": "cooldown-2",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "Walk about a bit, love. Don't just stop. And have a drink. And ring your mother."
+    }
+   ]
+  }
+ ],
+ "home_open": [
+  {
+   "id": "home_open-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Now for the tricky part. Getting out. Take {item} home, and do not lead them to your door. You have {time}. Easy running. No heroics."
+    }
+   ]
+  },
+  {
+   "id": "home_open-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Extraction time. The helicopter is coming. It is not. You know about the leaflet. Run home, agent. You have {time}."
+    }
+   ]
+  }
+ ],
+ "home_mid": [
+  {
+   "id": "home_mid-1",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "You're still being followed, but it's only a duck, and I think it just likes you."
+    }
+   ]
+  },
+  {
+   "id": "home_mid-2",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "I've put the kettle on. I put it on when you set off. It's had a hard time."
+    }
+   ]
+  },
+  {
+   "id": "home_mid-3",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Keep it relaxed. You are carrying precious cargo, and also {item}."
+    }
+   ]
+  }
+ ],
+ "home_done": [
+  {
+   "id": "home_done-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "You are home. {item} is safe. Nottingham is safe. Cobs, are still cobs. Outstanding work, agent."
+    }
+   ]
+  },
+  {
+   "id": "home_done-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Welcome back, agent. Your country thanks you. Quietly. In a way it will deny."
+    }
+   ]
+  }
+ ],
+ "baron_lose": [
+  {
+   "id": "baron_lose-1",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "This is not over, runner! I will be back! And next time, I will bring, a panini!"
+    }
+   ]
+  },
+  {
+   "id": "baron_lose-2",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "Defeated! By a person in those shorts!"
+    },
+    {
+     "who": "control",
+     "text": "Goodbye, Baron."
+    }
+   ]
+  }
+ ],
+ "abort": [
+  {
+   "id": "abort-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Mission aborted. No shame in it. We will tell everyone you were captured by something impressive."
+    }
+   ]
+  },
+  {
+   "id": "abort-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Understood. Standing down. You still ran further than Gary ever has."
+    },
+    {
+     "who": "gary",
+     "text": "That's true."
+    }
+   ]
+  }
+ ],
+ "pause": [
+  {
+   "id": "pause-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Paused. Holding position. Act like you are looking at your phone."
+    }
+   ]
+  },
+  {
+   "id": "pause-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Paused. The Baron has also paused. It is only fair."
+    }
+   ]
+  }
+ ],
+ "resume": [
+  {
+   "id": "resume-1",
+   "parts": [
+    {
+     "who": "control",
+     "text": "And we are back. Nobody saw that."
+    }
+   ]
+  },
+  {
+   "id": "resume-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Resuming. Where were we? You were running. Do that."
+    }
+   ]
+  }
+ ],
+ "gps": [
+  {
+   "id": "gps-1",
+   "parts": [
+    {
+     "who": "brenda",
+     "text": "I have lost the satellites. Keep going. I will pretend I know where you are."
+    }
+   ]
+  }
+ ],
+ "gpsok": [
+  {
+   "id": "gpsok-1",
+   "parts": [
+    {
+     "who": "brenda",
+     "text": "Satellites found. They were behind the sofa."
+    }
+   ]
+  }
+ ],
+ "offroute": [
+  {
+   "id": "offroute-1",
+   "parts": [
+    {
+     "who": "brenda",
+     "text": "This is not the way I would have gone. But I am a computer, and you are the one with the legs."
+    }
+   ]
+  }
+ ],
+ "banter": [
+  {
+   "id": "banter-1",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "Quick question. If a tomato is a fruit, is ketchup a smoothie? No rush."
+    }
+   ]
+  },
+  {
+   "id": "banter-2",
+   "parts": [
+    {
+     "who": "control",
+     "text": "We checked your file. Under special skills you have written, I once ate a whole Viennetta. That got you the job."
+    }
+   ]
+  },
+  {
+   "id": "banter-3",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "I'm at Bingo, love, but I've got you in my other ear. Two fat ladies. Not you."
+    }
+   ]
+  },
+  {
+   "id": "banter-4",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "I've done a drawing of the Baron. It's just a circle with a moustache. Control says it's the best intelligence we have."
+    }
+   ]
+  },
+  {
+   "id": "banter-5",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "Tell me, runner. What do you call a round bread thing?"
+    },
+    {
+     "who": "control",
+     "text": "Do not engage."
+    },
+    {
+     "who": "baron",
+     "text": "Say bap. Just once."
+    },
+    {
+     "who": "control",
+     "text": "Agent, think of your family."
+    }
+   ]
+  },
+  {
+   "id": "banter-6",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Shoulders down. Relax your hands. Run like you are holding a crisp in each one, and they are the good crisps."
+    }
+   ]
+  },
+  {
+   "id": "banter-7",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "Did you know a goose can remember your face? I didn't, until I got the letter."
+    }
+   ]
+  },
+  {
+   "id": "banter-8",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Reminder. If captured, tell them nothing. If they offer you a biscuit, tell them about Gary."
+    }
+   ]
+  },
+  {
+   "id": "banter-9",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "Your cousin's running now as well. She's got the proper leggings. I'm not saying anything. I'm just saying."
+    }
+   ]
+  },
+  {
+   "id": "banter-10",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Stand tall. Quick, light steps. You are a gazelle. A gazelle with a mortgage."
+    }
+   ]
+  },
+  {
+   "id": "banter-11",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "I tried running once. I got to the end of the drive. It's a short drive. It was a nice day out, though."
+    }
+   ]
+  },
+  {
+   "id": "banter-12",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Our analysts say you are now travelling at the speed of a determined badger."
+    }
+   ]
+  },
+  {
+   "id": "banter-13",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "I had a dream once, runner. A simple bakery. A simple bap. Then a man from Bulwell laughed at me."
+    },
+    {
+     "who": "control",
+     "text": "It was more than one man."
+    }
+   ]
+  },
+  {
+   "id": "banter-14",
+   "parts": [
+    {
+     "who": "control",
+     "text": "If a member of the public asks what you are doing, say, jogging. It is technically true, and it always ends the conversation."
+    }
+   ]
+  },
+  {
+   "id": "banter-15",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "Are you wearing a vest? I can hear that you're not wearing a vest."
+    }
+   ]
+  },
+  {
+   "id": "banter-16",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "Control's gone to the loo, so I'm in charge. Um. Carry on. I think I've ordered a submarine."
+    }
+   ]
+  },
+  {
+   "id": "banter-17",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Breathe. In for three steps, out for two. If you lose count, you are breathing. That will do."
+    }
+   ]
+  },
+  {
+   "id": "banter-18",
+   "parts": [
+    {
+     "who": "baron",
+     "text": "My geese have been trained by the finest minds in Loughborough."
+    },
+    {
+     "who": "gary",
+     "text": "Ooh, they are good at sport, there."
+    }
+   ]
+  },
+  {
+   "id": "banter-19",
+   "parts": [
+    {
+     "who": "control",
+     "text": "You are now legally the fastest thing on this pavement. Unless there is a whippet. Is there a whippet?"
+    }
+   ]
+  },
+  {
+   "id": "banter-20",
+   "parts": [
+    {
+     "who": "gary",
+     "text": "I've been told to do motivation. So. You can do it. That's all they gave me. There was a second page."
+    }
+   ]
+  },
+  {
+   "id": "banter-21",
+   "parts": [
+    {
+     "who": "nan",
+     "text": "I told the whole bus you're a spy. They were ever so pleased. One of them's a spy as well."
+    }
+   ]
+  },
+  {
+   "id": "banter-22",
+   "parts": [
+    {
+     "who": "control",
+     "text": "Somewhere out there, someone is on their sofa, eating cheese, living a perfect life. Anyway. Keep running."
+    }
+   ]
+  }
+ ]
+}
